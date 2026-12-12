@@ -18,17 +18,6 @@ window.SITE_CONFIG = {
       height: 1200,
       alt: "Storybook illustration of a baby macaque hugging an orangutan plush, with the Japanese word パンチ and a small heart"
     },
-    {
-      id: "hang-in-there-mug",
-      name: "Hang in there mug",
-      note: "White 11 oz ceramic mug.",
-      price: 17.99,
-      url: "#",
-      image: "assets/hang-in-there-mug.jpg?v=3",
-      width: 1200,
-      height: 1200,
-      alt: "White ceramic mug printed with a baby macaque hanging from a branch while holding an orangutan plush, beside the words Hang in there"
-    }
   ],
   charity: {
     name: "Born Free USA Primate Sanctuary",
