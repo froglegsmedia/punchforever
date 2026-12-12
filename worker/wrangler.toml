@@ -1,0 +1,8 @@
+name = "punchforever-notes"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "punchforever-notes"
+database_id = "cef7aa00-39b8-4d78-9195-7748c6f5256e"

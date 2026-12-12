@@ -75,6 +75,38 @@
       <div class="cards" data-products></div>
     </section>
 
+    <section class="notes" id="notes" aria-labelledby="notes-title" data-notes data-api="https://punchforever-notes.froglegsmedia.workers.dev/notes">
+      <div class="wrap">
+        <h2 id="notes-title">Leave Punch a note <span class="notes-ja" lang="ja">パンチ</span></h2>
+        <p class="notes-lede">Write a few words for Punch. Your note will join the others on the wall.</p>
+
+        <form class="notes-form" data-notes-form novalidate>
+          <label class="notes-label" for="note-body">Your note</label>
+          <textarea id="note-body" name="body" rows="4" placeholder="Thank you for the hugs, Punch." autocomplete="off" required data-note-body></textarea>
+          <p class="notes-count" aria-hidden="true"><span data-note-count>0</span> / 200</p>
+
+          <label class="notes-label" for="note-name">First name <span class="notes-optional">(optional)</span></label>
+          <input id="note-name" name="name" type="text" maxlength="30" autocomplete="given-name" data-note-name>
+
+          <div class="notes-trap" aria-hidden="true">
+            <label>Leave this empty <input type="text" name="website" tabindex="-1" autocomplete="off" data-note-trap></label>
+          </div>
+
+          <div class="notes-send">
+            <button type="submit" class="buy notes-button" data-note-submit>Send note</button>
+            <span class="notes-hearts" aria-hidden="true" data-note-hearts></span>
+          </div>
+          <p class="notes-status" role="status" aria-live="polite" data-note-status></p>
+          <p class="notes-fine">Please keep it kind. No links or handles. Notes are public.</p>
+        </form>
+
+        <h3 class="notes-wall-title">The wall</h3>
+        <p class="notes-empty" data-note-empty hidden>No notes yet. You could be the first.</p>
+        <ul class="note-wall" data-note-wall aria-label="Notes for Punch"></ul>
+        <p class="notes-more"><button type="button" class="notes-more-link" data-note-more hidden>Show more notes</button></p>
+      </div>
+    </section>
+
     <section class="giving" aria-labelledby="help">
       <div class="wrap">
         <div class="giving-mark" aria-hidden="true">
@@ -95,5 +127,6 @@
 
   <script src="js/site-config.js"></script>
   <script src="js/main.js"></script>
+  <script src="js/notes.js"></script>
 </body>
 </html>
