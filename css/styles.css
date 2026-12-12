@@ -717,3 +717,41 @@ a {
   outline-offset: 1px;
   border-color: var(--orange);
 }
+
+.hero-photo {
+  margin-top: 1.15rem;
+  margin-bottom: 0;
+  text-align: center;
+}
+
+.hero-photo picture {
+  display: block;
+}
+
+.hero-photo img {
+  display: block;
+  width: 100%;
+  max-width: 440px;
+  height: auto;
+  margin-inline: auto;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(58, 36, 22, 0.16);
+}
+
+.hero-credit {
+  margin-top: 0.55rem;
+  color: var(--label);
+  font-size: 0.74rem;
+  letter-spacing: 0.02em;
+}
+
+.hero-credit a {
+  color: inherit;
+  text-underline-offset: 2px;
+}
+
+@media (min-width: 720px) {
+  .hero-photo {
+    margin-top: 1.75rem;
+  }
+}
