@@ -59,6 +59,21 @@
       }
 
       article.appendChild(img);
+      if (product.images && product.images.length > 1 && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        (function (el, list) {
+          var i = 0;
+          list.forEach(function (src) { var pre = new Image(); pre.src = src; });
+          el.style.transition = "opacity 0.5s ease";
+          setInterval(function () {
+            el.style.opacity = "0";
+            setTimeout(function () {
+              i = (i + 1) % list.length;
+              el.src = list[i];
+              el.style.opacity = "1";
+            }, 500);
+          }, 3000);
+        })(img, product.images);
+      }
       body.appendChild(title);
       if (product.note) body.appendChild(note);
       body.appendChild(price);

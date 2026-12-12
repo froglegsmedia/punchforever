@@ -25,6 +25,7 @@ window.SITE_CONFIG = {
       price: 17.99,
       url: "#",
       image: "assets/hang-in-there-mug.jpg?v=3",
+      images: ["assets/hang-in-there-mug.jpg?v=3", "assets/hang-in-there-mug-front.jpg?v=1"],
       width: 1200,
       height: 1200,
       alt: "White ceramic mug printed with a baby macaque hanging from a branch while holding an orangutan plush, beside the words Hang in there"
