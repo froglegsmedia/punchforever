@@ -5,8 +5,12 @@
 // Add a future custom domain here, e.g. "https://punchforevershop.com".
 const ALLOWED_ORIGINS = [
   "https://froglegsmedia.github.io",
+  "http://froglegsmedia.github.io",
   "https://punchforever.shop",
   "https://www.punchforever.shop",
+  // http origins: visitors reach the site over http until the HTTPS certificate is issued.
+  "http://punchforever.shop",
+  "http://www.punchforever.shop",
 ];
 
 const MAX_BODY = 200;
