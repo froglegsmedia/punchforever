@@ -13,7 +13,7 @@ window.SITE_CONFIG = {
       note: "White tee, sizes S to 3XL.",
       price: 29.99,
       url: "#",
-      image: "assets/punch-hug-katakana.jpg?v=2",
+      image: "assets/punch-hug-katakana.jpg?v=3",
       width: 1200,
       height: 1200,
       alt: "Storybook illustration of a baby macaque hugging an orangutan plush, with the Japanese word パンチ and a small heart"
