@@ -7,44 +7,65 @@
     currency: "USD"
   });
 
-  (config.products || []).forEach(function (product) {
-    var nameEl = document.querySelector('[data-name-for="' + product.id + '"]');
-    if (nameEl && product.name) nameEl.textContent = product.name;
+  var list = document.querySelector("[data-products]");
+  if (list) {
+    list.textContent = "";
+    (config.products || []).forEach(function (product, index) {
+      var article = document.createElement("article");
+      article.className = "card";
+      if (product.width && product.height && product.width > product.height) {
+        article.className += " card-landscape";
+      }
 
-    var image = document.querySelector('[data-image-for="' + product.id + '"]');
-    if (image) {
-      if (product.image) image.src = product.image;
-      if (product.alt) image.alt = product.alt;
-    }
+      var img = document.createElement("img");
+      img.src = product.image || "";
+      img.alt = product.alt || product.name || "";
+      img.decoding = "async";
+      if (product.width) img.width = product.width;
+      if (product.height) img.height = product.height;
+      if (index === 0) img.setAttribute("fetchpriority", "high");
 
-    var priceEl = document.querySelector('[data-price-for="' + product.id + '"]');
-    var amount = Number(product.price);
-    if (priceEl && Number.isFinite(amount)) {
-      priceEl.textContent = money.format(amount);
-    }
+      var body = document.createElement("div");
+      body.className = "card-body";
 
-    var slot = document.querySelector('[data-buy-for="' + product.id + '"]');
-    if (!slot) return;
+      var title = document.createElement("h3");
+      title.textContent = product.name || "";
 
-    var url = String(product.url == null ? "" : product.url).trim();
-    slot.textContent = "";
+      var note = document.createElement("p");
+      note.className = "note";
+      note.textContent = product.note || "";
 
-    if (url && url !== "#") {
-      var link = document.createElement("a");
-      link.className = "buy";
-      link.href = url;
-      link.textContent = "Buy";
-      slot.appendChild(link);
-      return;
-    }
+      var price = document.createElement("p");
+      price.className = "price";
+      var amount = Number(product.price);
+      if (Number.isFinite(amount)) price.textContent = money.format(amount);
 
-    var button = document.createElement("button");
-    button.type = "button";
-    button.className = "buy is-soon";
-    button.disabled = true;
-    button.textContent = "Coming soon";
-    slot.appendChild(button);
-  });
+      var slot = document.createElement("div");
+      var url = String(product.url == null ? "" : product.url).trim();
+      if (url && url !== "#") {
+        var link = document.createElement("a");
+        link.className = "buy";
+        link.href = url;
+        link.textContent = "Buy";
+        slot.appendChild(link);
+      } else {
+        var button = document.createElement("button");
+        button.type = "button";
+        button.className = "buy is-soon";
+        button.disabled = true;
+        button.textContent = "Coming soon";
+        slot.appendChild(button);
+      }
+
+      article.appendChild(img);
+      body.appendChild(title);
+      if (product.note) body.appendChild(note);
+      body.appendChild(price);
+      body.appendChild(slot);
+      article.appendChild(body);
+      list.appendChild(article);
+    });
+  }
 
   var charity = config.charity || {};
   var line = document.querySelector("[data-charity-line]");

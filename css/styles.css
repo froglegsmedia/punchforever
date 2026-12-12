@@ -160,10 +160,8 @@ a {
   text-transform: uppercase;
 }
 
-.shop-intro {
-  margin: 0.55rem 0 1.35rem;
-  text-align: center;
-  color: var(--ink-soft);
+.shop .label {
+  margin-bottom: 1.35rem;
 }
 
 .cards {
@@ -184,6 +182,12 @@ a {
   width: 100%;
   height: auto;
   background: #fff;
+  object-fit: contain;
+  object-position: center;
+}
+
+.card-landscape img {
+  background: #f3f0ea;
 }
 
 .card-body {
