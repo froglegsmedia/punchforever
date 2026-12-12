@@ -1,4 +1,4 @@
-/* Remember Punch
+/* Punch Forever
    Change prices, product links, and the sanctuary here.
    A product url of "#" shows "Coming soon" instead of a buy link.
    donationPledge is optional. Leave it as an empty string to hide that line.

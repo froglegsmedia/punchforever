@@ -1,6 +1,6 @@
 # Publishes this static site to GitHub Pages.
 # The Actions token cannot turn Pages on by itself. Once, in
-# https://github.com/froglegsmedia/rememberpunch/settings/pages
+# https://github.com/froglegsmedia/punchforever/settings/pages
 # set Source to GitHub Actions, then re-run this workflow.
 name: Deploy GitHub Pages
 
