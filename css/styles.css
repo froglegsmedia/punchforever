@@ -755,3 +755,30 @@ a {
     margin-top: 1.75rem;
   }
 }
+
+.hero-art {
+  margin-top: 1rem;
+  margin-bottom: 0;
+  text-align: center;
+}
+
+.hero-art picture {
+  display: block;
+}
+
+.hero-art img {
+  display: block;
+  width: min(78vw, 300px);
+  height: auto;
+  margin-inline: auto;
+}
+
+@media (min-width: 720px) {
+  .hero-art {
+    margin-top: 1.5rem;
+  }
+
+  .hero-art img {
+    width: 360px;
+  }
+}
