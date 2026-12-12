@@ -13,7 +13,7 @@ window.SITE_CONFIG = {
       note: "White tee, sizes S to 3XL.",
       price: 29.99,
       url: "#",
-      image: "assets/punch-hug-katakana.jpg",
+      image: "assets/punch-hug-katakana.jpg?v=2",
       width: 900,
       height: 1125,
       alt: "Storybook illustration of a baby macaque hugging an orangutan plush, with the Japanese word パンチ and a small heart"
@@ -24,7 +24,7 @@ window.SITE_CONFIG = {
       note: "White tee, sizes S to 3XL.",
       price: 29.99,
       url: "#",
-      image: "assets/punch-forever-tee.jpg",
+      image: "assets/punch-forever-tee.jpg?v=2",
       width: 900,
       height: 1125,
       alt: "Storybook illustration of a baby macaque hugging an orangutan plush, lettered Punch Forever, with パンチ and a small heart below"
@@ -35,7 +35,7 @@ window.SITE_CONFIG = {
       note: "White 11 oz ceramic mug.",
       price: 17.99,
       url: "#",
-      image: "assets/hang-in-there-mug.jpg",
+      image: "assets/hang-in-there-mug.jpg?v=2",
       width: 1800,
       height: 1200,
       alt: "White ceramic mug printed with a baby macaque hanging from a branch while holding an orangutan plush, beside the words Hang in there"
