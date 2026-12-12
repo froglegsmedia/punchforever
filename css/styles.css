@@ -170,6 +170,8 @@ a {
 }
 
 .card {
+  display: flex;
+  flex-direction: column;
   background: var(--paper);
   border: 1px solid var(--line);
   border-radius: 1.25rem;
@@ -191,7 +193,14 @@ a {
 }
 
 .card-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
   padding: 0.2rem 1.15rem 1.25rem;
+}
+
+.card-action {
+  margin-top: auto;
 }
 
 .card h3 {
@@ -334,9 +343,9 @@ a {
   }
 
   .cards {
-    grid-template-columns: 1fr 1fr;
-    gap: 1.5rem;
-    align-items: start;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.25rem;
+    align-items: stretch;
   }
 
   .shop {

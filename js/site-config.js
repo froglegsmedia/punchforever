@@ -8,17 +8,6 @@
 window.SITE_CONFIG = {
   products: [
     {
-      id: "punch",
-      name: "PUNCH tee",
-      note: "White tee, sizes S to 3XL.",
-      price: 29.99,
-      url: "#",
-      image: "assets/punch-tee.jpg",
-      width: 900,
-      height: 1125,
-      alt: "Storybook illustration of a baby macaque hugging an orange orangutan plush, with the word PUNCH below"
-    },
-    {
       id: "punch-hug",
       name: "Punch hug tee",
       note: "White tee, sizes S to 3XL.",

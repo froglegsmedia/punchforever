@@ -41,6 +41,7 @@
       if (Number.isFinite(amount)) price.textContent = money.format(amount);
 
       var slot = document.createElement("div");
+      slot.className = "card-action";
       var url = String(product.url == null ? "" : product.url).trim();
       if (url && url !== "#") {
         var link = document.createElement("a");
