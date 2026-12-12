@@ -89,7 +89,7 @@ a {
 }
 
 .hero {
-  padding: 1.35rem 0 0.4rem;
+  padding: 1.35rem 0 0;
   text-align: center;
 }
 
@@ -145,33 +145,8 @@ a {
   margin-top: 0;
 }
 
-.rule {
-  display: flex;
-  justify-content: center;
-  margin: 1.6rem 0 0.2rem;
-}
-
-.rule span {
-  position: relative;
-  width: 4.75rem;
-  height: 1px;
-  background: rgba(122, 74, 42, 0.45);
-}
-
-.rule span::after {
-  content: "";
-  position: absolute;
-  left: 50%;
-  top: 50%;
-  width: 7px;
-  height: 7px;
-  border: 1px solid rgba(122, 74, 42, 0.75);
-  background: var(--cream);
-  transform: translate(-50%, -50%) rotate(45deg);
-}
-
 .shop {
-  padding: 1.35rem 0 3rem;
+  padding: 2.25rem 0 3rem;
 }
 
 .label {
@@ -361,6 +336,7 @@ a {
   }
 
   .shop {
+    padding-top: 2.75rem;
     padding-bottom: 3.5rem;
   }
 
