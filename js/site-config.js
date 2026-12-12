@@ -28,6 +28,17 @@ window.SITE_CONFIG = {
       width: 1200,
       height: 1200,
       alt: "White ceramic mug printed with a baby macaque hanging from a branch while holding an orangutan plush, beside the words Hang in there"
+    },
+    {
+      id: "punch-hug-sticker",
+      name: "Punch hug sticker",
+      note: "Kiss-cut vinyl sticker, 2 to 6 inches.",
+      price: 4.99,
+      url: "#",
+      image: "assets/punch-hug-sticker.jpg?v=1",
+      width: 1200,
+      height: 1200,
+      alt: "Kiss-cut sticker of a baby macaque hugging an orangutan plush with パンチ and a heart, stuck on a laptop"
     }
   ],
   charity: {
