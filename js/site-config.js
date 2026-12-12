@@ -35,7 +35,7 @@ window.SITE_CONFIG = {
       note: "White 11 oz ceramic mug.",
       price: 17.99,
       url: "#",
-      image: "assets/hang-in-there-mug.jpg?v=2",
+      image: "assets/hang-in-there-mug.jpg?v=3",
       width: 1800,
       height: 1200,
       alt: "White ceramic mug printed with a baby macaque hanging from a branch while holding an orangutan plush, beside the words Hang in there"
