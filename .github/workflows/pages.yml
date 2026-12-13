@@ -46,17 +46,20 @@ jobs:
         run: |
           set -u
           echo "Pointing Pages at punchkunforever.com"
-          gh api --method PUT -H "Accept: application/vnd.github+json" \
+          if ! gh api --method PUT -H "Accept: application/vnd.github+json" \
             "repos/${{ github.repository }}/pages" \
             -f cname='punchkunforever.com' \
-            --jq '{cname,https_enforced,html_url}'
+            --jq '{cname,https_enforced,html_url}'; then
+            echo "This token cannot change the Pages custom domain. The CNAME file is punchkunforever.com. Set that domain in the repository Pages settings, then re-run this workflow to enforce HTTPS."
+            exit 0
+          fi
           for i in 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15; do
             echo "HTTPS attempt $i"
             if gh api --method PUT -H "Accept: application/vnd.github+json" \
               "repos/${{ github.repository }}/pages" \
               -f cname='punchkunforever.com' \
               -F https_enforced=true \
-              --jq '{cname,https_enforced}' ; then
+              --jq '{cname,https_enforced}'; then
               echo "HTTPS enforced"
               exit 0
             fi
