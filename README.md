@@ -4,7 +4,7 @@ Independent fan tribute page for Punch. Static HTML, served from this repo.
 
 Edit prices, product links, and the sanctuary in `js/site-config.js`.
 
-Live site: https://froglegsmedia.github.io/punchforever/
+Live site: https://punchkunforever.com/
 
 ## Leave Punch a note (notes wall)
 
