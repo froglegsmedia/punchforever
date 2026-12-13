@@ -582,6 +582,12 @@ a {
   font-style: italic;
 }
 
+.note-who-heart {
+  margin-left: 0.35em;
+  color: var(--heart);
+  font-style: normal;
+}
+
 .note-paper.is-new {
   animation: noteRise 1.1s cubic-bezier(0.2, 0.8, 0.25, 1) both;
 }

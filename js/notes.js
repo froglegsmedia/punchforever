@@ -72,6 +72,11 @@
     var who = document.createElement("p");
     who.className = "note-who";
     who.textContent = note.name ? "From " + note.name : "From a friend";
+    var whoHeart = document.createElement("span");
+    whoHeart.className = "note-who-heart";
+    whoHeart.setAttribute("aria-hidden", "true");
+    whoHeart.textContent = "\u2665";
+    who.appendChild(whoHeart);
 
     li.appendChild(pin);
     li.appendChild(text);
