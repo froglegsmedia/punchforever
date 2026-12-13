@@ -7,7 +7,7 @@
     currency: "USD"
   });
 
-  var checkoutBase = String(config.checkoutBase || "https://shop.punchforever.shop").replace(/\/+$/, "");
+  var checkoutBase = String(config.checkoutBase || "https://shop.punchkunforever.com").replace(/\/+$/, "");
   var MAX_QTY = 10;
 
   function checkoutUrl(variantId, qty) {

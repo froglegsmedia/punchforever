@@ -11,7 +11,7 @@
    Prices are US dollars.
 */
 window.SITE_CONFIG = {
-  checkoutBase: "https://shop.punchforever.shop",
+  checkoutBase: "https://shop.punchkunforever.com",
   products: [
     {
       id: "punch-hug",
